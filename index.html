@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Space+Mono:wght@400;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- <div class="bg-grid">
+        <div></div><div></div><div></div><div></div>
+        <div></div><div></div><div></div><div></div>
+    </div> -->
+
+    <nav>
+        <div class="nav-container">
+            <div class="logo">PORTFOLIO</div>
+              <ul class="nav-links">
+                 <li><a href="#about" class="active">About</a></li>
+                 <li><a href="#projects">Projects</a></li>
+                 <li><a href="#skills">Skills</a></li>
+                 <li><a href="#contact">Contact</a></li>
+                 <li><button id="themeToggle" class="theme-toggle-btn" aria-label="Toggle Theme">☀️</button></li>
+              </ul>
+        </div>
+    </nav>
+
+    <!-- <div class="side-text">
+        <p>Open to internships — Summer 2026</p>
+    </div> -->
+
+    <section id="hero" class="container">
+        <p class="mono-subtitle">BTECH CSE AIML STUDENT — BUILDING INTELLIGENT SYSTEMS</p>
+        <h1 class="hero-title">
+            Training<br>
+            <span class="text-yellow">machines</span><br>
+            to learn.
+        </h1>
+        <p class="hero-desc">
+            AI/ML student passionate about deep learning, computer vision, and NLP — transforming data into intelligent solutions.
+        </p>
+        <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">View projects ↗</a>
+            <a href="#contact" class="btn btn-secondary">Get in touch</a>
+        </div>
+    </section>
+
+    <section class="container stats-grid border-top">
+        <div class="stat-box">
+            <h3>2rd</h3>
+            <p>YEAR BTECH</p>
+        </div>
+        <div class="stat-box">
+            <h3>12+</h3>
+            <p>AI/ML PROJECTS</p>
+        </div>
+        <div class="stat-box">
+            <h3>7.5</h3>
+            <p>CGPA</p>
+        </div>
+        <div class="stat-box">
+            <h3>5</h3>
+            <p>CERTIFICATIONS</p>
+        </div>
+    </section>
+
+    <section id="about" class="container border-top">
+        <p class="section-label">ABOUT</p>
+        <div class="about-content">
+            <div class="about-image">
+                <img src="profilephoto.jpg" alt="Profile">
+                
+            </div>
+            <div class="about-text">
+                <h2>Exploring the intersection of <span class="text-orange italic">algorithms</span> and <span class="text-yellow italic">intelligence.</span></h2>
+                <p>My name is <b>Abhimanyu Dixit</b> urrently pursuing BTech in Computer Science with specialization in Artificial Intelligence and Machine Learning. My journey started with curiosity about neural networks, evolved into hands-on projects in deep learning, and now I'm building intelligent systems that solve real-world problems.</p>
+                <p>I thrive at the crossroads of theory and application — implementing cutting-edge research papers, fine-tuning transformer models, and deploying ML pipelines to production. From computer vision to NLP, I love experimenting with diverse AI domains.</p>
+                <!-- <div class="social-links">
+                    <a href="#" class="btn btn-outline">GitHub</a>
+                    <a href="#" class="btn btn-outline">LinkedIn</a>
+                    <a href="#" class="btn btn-outline">Email</a>
+                </div> -->
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="container border-top">
+        <div class="section-header">
+            <div>
+                <p class="section-label">PROJECTS</p>
+                <h2>Selected work</h2>
+            </div>
+            
+        </div>
+        
+        <div class="projects-grid">
+            <div class="project-card">
+                <p class="project-year">2027</p>
+                <h3>Neural Vision — Object Detection</h3>
+                <p>Real-time object detection system using YOLOv8 with 92% accuracy. Implemented custom training pipeline with 15K labeled images for smart surveillance.</p>
+                <div class="tags">
+                    <span>Python</span><span>PyTorch</span><span>OpenCV</span><span>YOLO</span>
+                </div>
+            </div>
+            <div class="project-card">
+                <p class="project-year">2027</p>
+                <h3>SentiMind — Sentiment Analyzer</h3>
+                <p>NLP model analyzing social media sentiment with BERT transformers. Deployed Flask API processing 5K tweets/hour with real-time visualization dashboard.</p>
+                <div class="tags">
+                    <span>TensorFlow</span><span>BERT</span><span>Flask</span><span>React</span>
+                </div>
+            </div>
+            <div class="project-card">
+                <p class="project-year">2027</p>
+                <h3>PredictIQ — Sales Forecaster</h3>
+                <p>Time-series forecasting model for e-commerce using LSTM networks. Achieved 87% prediction accuracy for quarterly revenue projections.</p>
+                <div class="tags">
+                    <span>Scikit-learn</span><span>LSTM</span><span>Pandas</span><span>Plotly</span>
+                </div>
+            </div>
+            <div class="project-card">
+                <p class="project-year">2027</p>
+                <h3>ChatBot Arena — AI Assistant</h3>
+                <p>Conversational AI chatbot with custom-trained dialogue model. Integrated with knowledge base retrieval and deployed on college campus portal.</p>
+                <div class="tags">
+                    <span>Python</span><span>Transformers</span><span>FastAPI</span><span>LangChain</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="container border-top">
+        <p class="section-label">SKILLS</p>
+        <h2>Tools & craft</h2>
+        <div class="skills-grid">
+            <div class="skill-col">
+                <h4 class="text-yellow">AI/ML</h4>
+                <ul>
+                    <li>Python</li>
+                    <li>TensorFlow</li>
+                    <li>PyTorch</li>
+                </ul>
+            </div>
+            <div class="skill-col">
+                <h4 class="text-yellow">DATA SCIENCE</h4>
+                <ul>
+                    <li>Pandas</li>
+                    <li>NumPy</li>
+                    <li>Matplotlib</li>
+                </ul>
+            </div>
+            <div class="skill-col">
+                <h4 class="text-yellow">WEB DEV</h4>
+                <ul>
+                    <li>React</li>
+                    <li>Flask</li>
+                    <li>FastAPI</li>
+                </ul>
+            </div>
+            <div class="skill-col">
+                <h4 class="text-yellow">TOOLS & TECH</h4>
+                <ul>
+                    <li>Git</li>
+                    <li>Docker</li>
+                    <li>SQL</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="container border-top">
+        <div class="contact-wrapper">
+            <div class="contact-info">
+                <p class="section-label">CONTACT</p>
+                <h2>Let's build something <span class="text-yellow italic">worth using.</span></h2>
+                <p>I'm open to internships, freelance projects, and collaborative opportunities. Let's connect and create something innovative together!</p>
+            <div class="contact-links">
+                <a href="mailto:sgc.abhimanyu.4feb.8@gmail.com">✉ mail</a>
+    
+               <a href="https://github.com/sgcabhimanyu4feb8-ctrl" target="_blank" rel="noopener">⌨ github</a>
+    
+               <a href="https://www.linkedin.com/in/abhimanyu-dixit-531874404/?skipRedirect=true" target="_blank" rel="noopener">⚲ linkedin</a>
+             </div>
+            </div>
+            <div class="contact-form">
+                <form id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>NAME</label>
+                            <input type="text"  required>
+                        </div>
+                        <div class="form-group">
+                            <label>EMAIL</label>
+                            <input type="email"  required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>SUBJECT</label>
+                        <input type="text" placeholder="Contract — Design system audit" required>
+                    </div>
+                    <div class="form-group">
+                        <label>MESSAGE</label>
+                        <textarea placeholder="Tell me about the project, timeline, and budget..." rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send message ↗</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
